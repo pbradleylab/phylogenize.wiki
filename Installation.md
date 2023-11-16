@@ -10,11 +10,11 @@ Important::: We have replaced the BURST package with Vsearch. If you are having 
 ### Locally - Command line and Rstudio (MacOS/Linux)
 Please note, we assume in these instructions you are working off of base-r and NOT Rstudio. We describe at the bottom of this section how to use Rstudio while still installing the dependencies with mamba.
 
-#### Install with mamba - configuration file
+#### Mamba - configuration file
 You can make a conda evnironment using the supplied yaml file and not worry about installing any dependencies. Run `mamba env create -f environment.yml
 ` and then `mamba activate phylogenize`. Open base-r (look below for how to use Rstudio) and then type `devtools::install_bitbucket('pbradz/phylogenize/package/phylogenize')` followed by `library("phylogenize")` and then `phylogenize::install.data.figshare()`.
    
-#### Install with mamba - no configuration file
+#### Mamba - no configuration file
 1. Make sure you have R installed. You can verify if you type `R --version`. If you don't you can get the latest version [here](https://www.r-project.org/) or install it using mamba [here](https://anaconda.org/r/r).
    
    *P.S use this website to look for any packages you need to install. Conda is the older version of mamba and the commands are the same. For R the command is like so `mamba install -c r r`*
@@ -88,7 +88,7 @@ python setup.py install
 
 Further information about how to use q2-phylogenize can be found on its [git repository](https://bitbucket.org/pbradz/q2-phylogenize). If you are just using conda and not QIIME 2, you can just proceed to the section entitled "Running *phylogenize* using the R interface."
 
-### Installing *phylogenize* package for use on AWS
+### AWS
 
 We recommend you install *phylogenize* in a conda environment as above. However, because the default Amazon images are meant for headless operation they are missing some tools to deal with fonts that *phylogenize* uses to generate its plots. You can install those as follows:
 
@@ -99,7 +99,7 @@ sudo apt show zlib1g
 sudo apt install fontconfig
 ```
 
-### Re-installing
+### Re-installing After Update
 To **reinstall** *phylogenize*, the following should be all that's necessary:
 
 ```
