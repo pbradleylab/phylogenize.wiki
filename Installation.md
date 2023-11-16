@@ -98,3 +98,11 @@ sudo apt install zlib
 sudo apt show zlib1g
 sudo apt install fontconfig
 ```
+
+### Re-installing
+To **reinstall** *phylogenize*, the following should be all that's necessary:
+
+```
+devtools::install_bitbucket("pbradz/phylogenize/package/phylogenize")
+phylogenize::install.data.figshare()
+```
